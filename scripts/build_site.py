@@ -1440,7 +1440,7 @@ def build_brand(brand):
                 badge=f"{rk0['rank']}위 · {grade(m0['consensus'], m0['denom'])[0]} {m0['consensus']}/{m0['denom']}",
                 tally_n=m0["consensus"], tally_d=m0["denom"])
         cat_names = ", ".join(DET[k]["name"] for k in cats if k in DET)
-        desc = (f"{name}은(는) {cat_names} 카테고리에서 AI 6곳 추천 {rk0['rank']}위 "
+        desc = (f"{name} — {cat_names} 카테고리에서 AI 6곳 추천 {rk0['rank']}위 "
                 f"(합의 {m0['consensus']}/{m0['denom']} {grade(m0['consensus'], m0['denom'])[0]}, GenRank 지수 {fmt_score(rk0.get('score'))}). "
                 f"{EDITION} 에디션({WEEK_TXT} 측정) GenRank.com 데이터를 '여섯 표'로 읽습니다.")
         title = f"{name} — {cat_names} AI 6곳 추천 {rk0['rank']}위·합의 {m0['consensus']}/{m0['denom']} | 여섯 표"
