@@ -1,0 +1,25 @@
+{
+  "note": "홈·대표 카테고리·질문 페이지에 질문 단위 개표(6곳의 1순위 비교)를 싣기 위해 고른 질문 20개. scripts/fetch_questions.py --results 로 GenRank.com API v2 /questions/{slug}/results 를 받는다.",
+  "questions": [
+    {"slug": "coffee-brands-ko", "category": "products-food-coffee"},
+    {"slug": "skincare-products-deliver-results-budget-ko", "category": "products-beauty-skincare"},
+    {"slug": "tvs-picture-quality-ko", "category": "products-electronics-tvs"},
+    {"slug": "mobile-games-play-ko", "category": "content-gaming-mobile"},
+    {"slug": "instant-noodles-ready-meals-ko", "category": "products-food-instant"},
+    {"slug": "health-massage-best-massage-chair", "category": "products-health-massage"},
+    {"slug": "accommodations-best-hocance", "category": "places-accommodations"},
+    {"slug": "hair-salons-cuts-styling-ko", "category": "services-beauty-hair"},
+    {"slug": "sneakers-everyday-wear-ko", "category": "products-fashion-shoes"},
+    {"slug": "baby-strollers-best-strollers-2", "category": "products-baby-strollers"},
+    {"slug": "sports-camping-best-general", "category": "products-sports-camping"},
+    {"slug": "ai-assistants-best-general", "category": "software-ai-assistants"},
+    {"slug": "electronics-phones-best-general-4", "category": "products-electronics-phones"},
+    {"slug": "health-vitamins-best-red-ginseng", "category": "products-health-vitamins"},
+    {"slug": "food-snacks-best-general-2", "category": "products-food-snacks"},
+    {"slug": "dental-network-brands-affordable", "category": "services-health-dental"},
+    {"slug": "sunscreens-ko", "category": "products-beauty-suncare"},
+    {"slug": "fashion-bags-best-general", "category": "products-fashion-bags"},
+    {"slug": "coffee-machines-overall-ko", "category": "products-home-coffee-machines"},
+    {"slug": "air-purifiers-offer-value-money-ko", "category": "products-home-air"}
+  ]
+}
