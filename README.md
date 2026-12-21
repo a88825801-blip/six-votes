@@ -1,6 +1,8 @@
 # 여섯 표 — AI 6곳의 추천을 세다
 
-**살까 말까 고민될 때 AI 답 하나만 믿고 사기 찝찝한 20~30대 소비자는, GenRank.com의 공개 순위를 "AI 6곳 중 몇 곳이 그 브랜드를 입에 올렸는지(합의)"로 다시 읽어 이번 주에 무엇을 사고 어디서 먹을지 1분 안에 정합니다.** (2026-52 에디션 · 2026.12.20 측정 데이터, GenRank.com API v2)
+이규영(참가번호 0055)이 2026년 12월 21일 **GenRank.com 개발·영상 공모전 2027** 개발 트랙에 출품하기 위해 만들었다 — 살까 말까 고민될 때 AI 답 하나만 믿고 사기 찝찝한 20~30대 소비자가, GenRank.com의 공개 순위를 "AI 6곳 중 몇 곳이 그 브랜드를 입에 올렸는지(합의)"로 다시 읽고 이번 주에 무엇을 사고 어디서 먹을지 1분 안에 정하도록.
+
+(2026-52 에디션 · 2026.12.20 측정 데이터, GenRank.com API v2)
 
 > 배포 주소: **https://a88825801-blip.github.io/six-votes/**
 > 데이터 출처: **GenRank.com** — AI가 추천하는 브랜드 순위 (API v2, 2026-52 에디션 / 2026.12.20 측정)
@@ -25,6 +27,14 @@ GenRank.com은 ChatGPT · 네이버 AI 브리핑 · Claude · Gemini · 구글 A
 | 홈 (만장일치 · AI마다 갈린 곳 · 바뀐 곳 · 검색) | 카테고리 (합의 · AI별 1위 · 순위표) |
 | --- | --- |
 | ![홈](screenshots/home.png) | ![카테고리](screenshots/category.png) |
+
+| 순위표 행 펼침 (AI별 언급 횟수) | 검색 (브랜드명 → 카테고리) |
+| --- | --- |
+| ![행 펼침](screenshots/category-expanded.png) | ![검색](screenshots/search.png) |
+
+| 최근 8주 순위 흐름 | 인용 출처 유형 · 많이 인용된 도메인 |
+| --- | --- |
+| ![8주 흐름](screenshots/category-lower.png) | ![인용 출처](screenshots/category-bottom.png) |
 
 카테고리 페이지의 순위표는 행을 누르면 **AI별 언급 횟수**(예: `ChatGPT 4/24 · 네이버 브리핑 2/24 …`)가 펼쳐집니다.
 모든 데이터 화면에는 `출처: GenRank.com`과 측정 주차가 표시됩니다.
@@ -69,7 +79,7 @@ data/index.json     카테고리 요약·표면 메타 (127개)
 data/c/<key>.json   카테고리별 상세 (rankings · matrix · aiLeaders · history · citations)
 scripts/fetch_data.py   GenRank API v2 → appdata/ (키는 환경변수)
 scripts/build_data.py   appdata/ → data/
-screenshots/        README용 화면 캡처
+screenshots/        README용 화면 캡처 (실제 배포 URL에서 캡처)
 ```
 
 ## 로컬에서 열기
