@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a88825801-blip.github.io/six-votes/sitemap.xml
